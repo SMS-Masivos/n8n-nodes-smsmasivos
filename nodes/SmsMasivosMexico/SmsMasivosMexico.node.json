@@ -1,0 +1,17 @@
+{
+	"node": "@smsmasivos/n8n-nodes-smsmasivos.smsMasivosMexico",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Communication"],
+	"alias": ["sms", "text message", "otp", "2fa", "verification code", "smsmasivos", "mexico"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/SMS-Masivos/n8n-nodes-smsmasivos?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{ "url": "https://github.com/SMS-Masivos/n8n-nodes-smsmasivos?tab=readme-ov-file" }
+		]
+	}
+}

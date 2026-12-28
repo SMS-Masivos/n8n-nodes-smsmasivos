@@ -1,0 +1,68 @@
+{
+	"name": "@smsmasivos/n8n-nodes-smsmasivos",
+	"version": "0.1.0",
+	"description": "Official n8n node for SMS Masivos Mexico (smsmasivos.com.mx): send SMS and one-time passwords to phone numbers in Mexico, verify the codes, and check your credit balance",
+	"license": "MIT",
+	"homepage": "https://github.com/SMS-Masivos/n8n-nodes-smsmasivos#readme",
+	"bugs": {
+		"url": "https://github.com/SMS-Masivos/n8n-nodes-smsmasivos/issues"
+	},
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"sms",
+		"otp",
+		"2fa",
+		"smsmasivos",
+		"mexico"
+	],
+	"author": {
+		"name": "SMS Masivos",
+		"email": "hola@smsmasivos.com.mx",
+		"url": "https://www.smsmasivos.com.mx"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/SMS-Masivos/n8n-nodes-smsmasivos.git"
+	},
+	"publishConfig": {
+		"access": "public"
+	},
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "node --test test/*.test.mjs",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist",
+		"!dist/tsconfig.tsbuildinfo"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/SmsMasivosMexicoApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/SmsMasivosMexico/SmsMasivosMexico.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.7.4",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
