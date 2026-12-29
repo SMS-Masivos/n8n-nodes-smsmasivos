@@ -150,7 +150,7 @@ export async function prepareSendOtp(
 				invalid(
 					this,
 					`'Message' does not include {${name}}`,
-					'Write both {code} and {company}. For example: {code} is your {company} verification code.',
+					'Write both {code} and {company}. For example: Tu clave de {company} es {code}',
 				);
 			}
 		}

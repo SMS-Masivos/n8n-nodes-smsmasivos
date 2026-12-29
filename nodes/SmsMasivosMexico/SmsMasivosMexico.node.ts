@@ -176,7 +176,8 @@ export class SmsMasivosMexico implements INodeType {
 				default: '',
 				placeholder: 'e.g. Acme',
 				description:
-					'Name of your company, up to 40 characters. It replaces {company} in the message.',
+					'Name of your company, up to 40 characters. It replaces {company} in the message. Write it without emoji or the letters á, í, ó, ú and ñ: the API rejects them.',
+				hint: 'Without the letters á, í, ó, ú and ñ',
 				displayOptions: {
 					show: { resource: ['otp'], operation: ['send'] },
 					hide: { channel: ['whatsapp'] },
@@ -188,9 +189,9 @@ export class SmsMasivosMexico implements INodeType {
 				type: 'string',
 				typeOptions: { rows: 2 },
 				required: true,
-				default: '{code} is your {company} verification code',
+				default: 'Tu clave de {company} es {code}',
 				description:
-					'Text of the message. It must include {code}, where the code goes, and {company}, where the company name goes. Up to 160 characters, without emoji or the letters á, í, ó and ú.',
+					'Text of the message, in Spanish by default ("Your {company} code is {code}"). It must include {code}, where the code goes, and {company}, where the company name goes. Up to 160 characters, without emoji or the letters á, í, ó, ú and ñ.',
 				hint: 'Must include {code} and {company}',
 				displayOptions: {
 					show: { resource: ['otp'], operation: ['send'] },
